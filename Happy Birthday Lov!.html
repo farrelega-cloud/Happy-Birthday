@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HAPPY BIRTHDAY RARA!</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</head>
+
+<body style="background-image: url('https://plus.unsplash.com/premium_photo-1663837827386-2eb667eca095?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); background-size: cover; background-position: center;" class="flex justify-center items-center h-screen overflow-hidden">
+
+  <!-- Floating hearts animation -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <div class="floating-heart" style="left: 10%; animation-delay: 0s;">💖</div>
+    <div class="floating-heart" style="left: 20%; animation-delay: 2s;">💕</div>
+    <div class="floating-heart" style="left: 30%; animation-delay: 4s;">💗</div>
+    <div class="floating-heart" style="left: 40%; animation-delay: 1s;">💝</div>
+    <div class="floating-heart" style="left: 50%; animation-delay: 3s;">💖</div>
+    <div class="floating-heart" style="left: 60%; animation-delay: 5s;">💕</div>
+    <div class="floating-heart" style="left: 70%; animation-delay: 2.5s;">💗</div>
+    <div class="floating-heart" style="left: 80%; animation-delay: 4.5s;">💝</div>
+    <div class="floating-heart" style="left: 90%; animation-delay: 1.5s;">💖</div>
+  </div>
+
+  <!-- Cute dancing Psyduck-like characters -->
+  <div class="fixed bottom-4 left-4 pointer-events-none z-10">
+    <div class="psyduck-char animate__animated animate__bounce animate__infinite">
+      <div class="psyduck-body">🟡</div>
+      <div class="psyduck-face">😊</div>
+    </div>
+  </div>
+  
+  <div class="fixed bottom-20 right-8 pointer-events-none z-10">
+    <div class="psyduck-char animate__animated animate__swing animate__infinite" style="animation-delay: 0.5s;">
+      <div class="psyduck-body">🟡</div>
+      <div class="psyduck-face">😄</div>
+    </div>
+  </div>
+  
+  <div class="fixed top-1/2 left-8 pointer-events-none z-10">
+    <div class="psyduck-char animate__animated animate__wobble animate__infinite" style="animation-delay: 1s;">
+      <div class="psyduck-body">🟡</div>
+      <div class="psyduck-face">🤗</div>
+    </div>
+  </div>
+
+  <!-- Walking Psyduck across screen -->
+  <div class="fixed bottom-16 pointer-events-none z-10">
+    <div class="walking-psyduck">
+      <div class="psyduck-walker">
+        <div class="psyduck-body-big">🟡</div>
+        <div class="psyduck-face-big">😊</div>
+        <div class="psyduck-arms">🤲</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cute dancing characters -->
+  <div class="fixed bottom-4 right-4 pointer-events-none z-10">
+    <div class="dancing-char animate__animated animate__swing animate__infinite" style="animation-delay: 0.5s;">🎁</div>
+  </div>
+  <div class="fixed top-1/2 right-4 pointer-events-none z-10">
+    <div class="dancing-char animate__animated animate__wobble animate__infinite" style="animation-delay: 1s;">🎈</div>
+  </div>
+
+  <!-- Slide 1: Birthday Card -->
+  <div id="slide1" class="slide-container relative z-20">
+    <div class="bg-pink-400 px-10 py-8 border-4 border-pink-300 shadow-lg shadow-pink-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-80 relative overflow-hidden" id="kartu">
+      <!-- Cute corner decorations -->
+      <div class="absolute top-2 left-2 animate__animated animate__rotateIn animate__infinite" style="animation-duration: 3s;">🌟</div>
+      <div class="absolute top-2 right-2 animate__animated animate__rotateIn animate__infinite" style="animation-duration: 3s; animation-delay: 1s;">✨</div>
+      <div class="absolute bottom-2 left-2 animate__animated animate__bounceIn animate__infinite" style="animation-duration: 2s;">🎀</div>
+      <div class="absolute bottom-2 right-2 animate__animated animate__bounceIn animate__infinite" style="animation-duration: 2s; animation-delay: 0.5s;">🌸</div>
+
+      <h1 class="text-3xl text-pink-700 relative z-10">Happy Birthday</h1>
+      <h1 class="text-3xl text-pink-700 font-bold animate__animated animate__pulse animate__infinite relative z-10">Rara Cantik!</h1>
+      
+      <!-- Cute emoji line -->
+      <div class="my-3 text-2xl">
+        <span class="animate__animated animate__flash animate__infinite" style="animation-delay: 0s;">🎉</span>
+        <span class="animate__animated animate__flash animate__infinite" style="animation-delay: 0.5s;">🎊</span>
+        <span class="animate__animated animate__flash animate__infinite" style="animation-delay: 1s;">🎉</span>
+      </div>
+
+      <button class="mt-4 bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600 transition ease-in w-full animate__animated animate__delay-1s animate__tada relative z-10" onclick="ubahKartu()">
+        Pencet sini ya ayang!
+      </button>
+    </div>
+  </div>
+
+  <!-- Slide 2: Message Card -->
+  <div id="slide2" class="slide-container hidden relative z-20">
+    <div class="bg-pink-400 px-10 py-8 border-4 border-pink-300 shadow-lg shadow-pink-300 rounded-xl text-center m-8 w-80 relative overflow-hidden">
+      <!-- Floating cute emojis around the card -->
+      <div class="absolute -top-4 -left-4 text-3xl animate__animated animate__bounceIn animate__infinite" style="animation-duration: 2s;">🥳</div>
+      <div class="absolute -top-4 -right-4 text-3xl animate__animated animate__bounceIn animate__infinite" style="animation-duration: 2s; animation-delay: 0.5s;">🎂</div>
+      <div class="absolute -bottom-4 -left-4 text-3xl animate__animated animate__swing animate__infinite">🎈</div>
+      <div class="absolute -bottom-4 -right-4 text-3xl animate__animated animate__swing animate__infinite" style="animation-delay: 1s;">🎁</div>
+      
+      <!-- Cute dancing cat -->
+      <div class="absolute top-1/2 -right-12 transform -translate-y-1/2">
+        <div class="text-4xl animate__animated animate__bounce animate__infinite" style="animation-duration: 1.5s;">🐱</div>
+      </div>
+      
+      <!-- Cute dancing bear -->
+      <div class="absolute top-1/2 -left-12 transform -translate-y-1/2">
+        <div class="text-4xl animate__animated animate__bounceInLeft animate__infinite" style="animation-duration: 2s;">🧸</div>
+      </div>
+
+      <h1 class="font-semibold text-white animate__animated animate__zoomIn relative z-10">
+        Selamat ulang tahun, Rara ❤️<br/>
+        Semoga semua hal baik selalu menyertaimu.<br/>
+        Terima kasih sudah jadi sosok yang selalu hangat dan berarti buat aku.<br/>
+        Aku bersyukur bisa jalan bareng kamu sejauh ini, dan semoga masih panjang lagi.<br/>
+        Love you, always.<br/><br/>
+        🎁🎂 Happy Birthday, Cintaku! 🎂🎁
+      </h1>
+      <h2 class="mt-3 text-white animate__animated animate__fadeIn animate__delay-1s relative z-10">- Dari: Pawel Ganteng -</h2>
+      
+      <button class="mt-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full hover:from-purple-600 hover:to-pink-600 hover:scale-110 transition-all duration-300 ease-in w-full animate__animated animate__delay-2s animate__bounce animate__infinite text-lg font-bold shadow-lg relative z-10" onclick="putarLagu()">
+        🎵🎬 Putar Musik & Video! 🎬🎵
+      </button>
+    </div>
+  </div>
+
+  <!-- Slide 3: Video -->
+  <div id="slide3" class="slide-container hidden relative z-20">
+    <div class="bg-white rounded-xl shadow-2xl p-6 m-8 max-w-4xl w-full relative overflow-hidden">
+      <!-- Cute corner animations -->
+      <div class="absolute top-4 left-4 text-2xl animate__animated animate__rotateIn animate__infinite" style="animation-duration: 3s;">🎪</div>
+      <div class="absolute top-4 right-4 text-2xl animate__animated animate__rotateIn animate__infinite" style="animation-duration: 3s; animation-delay: 1s;">🎭</div>
+      
+      <!-- Dancing musical notes -->
+      <div class="absolute top-1/4 left-2 text-xl animate__animated animate__bounce animate__infinite" style="animation-delay: 0s;">🎵</div>
+      <div class="absolute top-1/2 left-2 text-xl animate__animated animate__bounce animate__infinite" style="animation-delay: 0.5s;">🎶</div>
+      <div class="absolute top-3/4 left-2 text-xl animate__animated animate__bounce animate__infinite" style="animation-delay: 1s;">🎵</div>
+      
+      <div class="absolute top-1/4 right-2 text-xl animate__animated animate__bounce animate__infinite" style="animation-delay: 1.5s;">🎶</div>
+      <div class="absolute top-1/2 right-2 text-xl animate__animated animate__bounce animate__infinite" style="animation-delay: 2s;">🎵</div>
+      <div class="absolute top-3/4 right-2 text-xl animate__animated animate__bounce animate__infinite" style="animation-delay: 0.3s;">🎶</div>
+
+      <div class="text-center mb-4 relative z-10">
+        <h2 class="text-3xl font-bold text-pink-600 animate__animated animate__fadeInDown">🎵 Lagu untuk Rara 🎵</h2>
+        <p class="text-gray-600 mt-2">Raim Laode - Lesung Pipi</p>
+        <div class="flex justify-center items-center mt-2">
+          <span class="text-sm text-green-600 animate__animated animate__flash animate__infinite">♪ Musik & Video berputar bersamaan ♪</span>
+          <span class="ml-2 text-xl animate__animated animate__swing animate__infinite">🎤</span>
+          <span class="ml-2 text-xl animate__animated animate__bounce animate__infinite">🎬</span>
+        </div>
+      </div>
+      
+      <div class="video-container relative z-10">
+        <iframe 
+          id="youtubeFrame"
+          width="100%" 
+          height="400" 
+          src="https://www.youtube.com/embed/phqCx6EiWUA?enablejsapi=1&autoplay=1&mute=0&controls=1&rel=0&start=0" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen 
+          class="rounded-lg">
+        </iframe>
+      </div>
+      
+      <div class="text-center mt-6 space-y-3 relative z-10">
+        <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 hover:scale-110 transition-all duration-300 ease-in animate__animated animate__pulse animate__infinite" onclick="backToStart()">
+          💕 Kembali ke Awal 💕
+        </button>
+        <br>
+        <button class="bg-gray-500 text-white px-4 py-1 rounded hover:bg-gray-600 hover:scale-105 transition-all duration-300 ease-in text-sm" onclick="previousSlide()">
+          ← Kembali ke Pesan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Audio element (hidden) -->
+  <audio id="bgMusic" loop>
+    <source src="raim-laode.mp3" type="audio/mpeg"/>
+    <source src="raim-laode.mp3" type="audio/mp3"/>
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <script>
+    let currentSlide = 1;
+    let bgMusic = document.getElementById('bgMusic');
+    let videoStartTime = 0; // Video will start from beginning
+
+    // confetti saat halaman dibuka
+    confetti({
+      particleCount: 100,
+      spread: 70,
+      origin: { y: 0.6 },
+    });
+
+    function ubahKartu() {
+      // Confetti saat transisi ke slide 2
+      confetti({
+        particleCount: 150,
+        spread: 90,
+        origin: { y: 0.7 },
+      });
+
+      // Transisi ke slide 2
+      document.getElementById('slide1').classList.add('hidden');
+      document.getElementById('slide2').classList.remove('hidden');
+      document.getElementById('slide2').classList.add('animate__animated', 'animate__fadeIn');
+      
+      currentSlide = 2;
+    }
+
+    function putarLagu() {
+      // Confetti besar saat tombol play diklik
+      confetti({
+        particleCount: 200,
+        spread: 120,
+        origin: { y: 0.6 },
+      });
+
+      // Transisi ke slide 3 terlebih dahulu
+      document.getElementById('slide2').classList.add('hidden');
+      document.getElementById('slide3').classList.remove('hidden');
+      document.getElementById('slide3').classList.add('animate__animated', 'animate__fadeIn');
+      
+      // Putar musik dan video bersamaan setelah slide muncul
+      setTimeout(() => {
+        // Auto-play video dengan reload iframe
+        const iframe = document.getElementById('youtubeFrame');
+        iframe.src = '';
+        
+        // Delay kecil untuk memastikan iframe ready
+        setTimeout(() => {
+          // Putar video
+          iframe.src = `https://www.youtube.com/embed/phqCx6EiWUA?enablejsapi=1&autoplay=1&mute=0&controls=1&rel=0&start=${videoStartTime}`;
+          
+          // Putar musik background bersamaan
+          bgMusic.play().then(() => {
+            console.log('Musik dan video berhasil diputar bersamaan!');
+          }).catch((error) => {
+            console.log('Error playing music:', error);
+            // Jika audio gagal, video tetap jalan
+            console.log('Video tetap berjalan meskipun audio gagal');
+          });
+        }, 200);
+        
+      }, 500);
+      
+      currentSlide = 3;
+    }
+
+    function previousSlide() {
+      if (currentSlide === 3) {
+        // Stop musik dan video ketika meninggalkan slide 3
+        bgMusic.pause();
+        bgMusic.currentTime = 0;
+        
+        // Pause video
+        const iframe = document.getElementById('youtubeFrame');
+        iframe.src = 'https://www.youtube.com/embed/phqCx6EiWUA?enablejsapi=1&autoplay=0&mute=0&controls=1&rel=0';
+        
+        document.getElementById('slide3').classList.add('hidden');
+        document.getElementById('slide2').classList.remove('hidden');
+        document.getElementById('slide2').classList.add('animate__animated', 'animate__fadeIn');
+        currentSlide = 2;
+      } else if (currentSlide === 2) {
+        document.getElementById('slide2').classList.add('hidden');
+        document.getElementById('slide1').classList.remove('hidden');
+        document.getElementById('slide1').classList.add('animate__animated', 'animate__fadeIn');
+        currentSlide = 1;
+      }
+    }
+
+    function backToStart() {
+      // Confetti akhir
+      confetti({
+        particleCount: 300,
+        spread: 160,
+        origin: { y: 0.5 },
+      });
+      
+      // Stop musik dan video
+      bgMusic.pause();
+      bgMusic.currentTime = 0;
+      
+      // Stop video
+      const iframe = document.getElementById('youtubeFrame');
+      iframe.src = 'https://www.youtube.com/embed/phqCx6EiWUA?enablejsapi=1&autoplay=0&mute=0&controls=1&rel=0';
+      
+      setTimeout(() => {
+        // Reset semua slide
+        document.getElementById('slide3').classList.add('hidden');
+        document.getElementById('slide2').classList.add('hidden');
+        document.getElementById('slide1').classList.remove('hidden');
+        
+        // Reset kartu ke kondisi awal dengan animasi yang lebih cute
+        document.getElementById('kartu').innerHTML = `
+          <!-- Cute corner decorations -->
+          <div class="absolute top-2 left-2 animate__animated animate__rotateIn animate__infinite" style="animation-duration: 3s;">🌟</div>
+          <div class="absolute top-2 right-2 animate__animated animate__rotateIn animate__infinite" style="animation-duration: 3s; animation-delay: 1s;">✨</div>
+          <div class="absolute bottom-2 left-2 animate__animated animate__bounceIn animate__infinite" style="animation-duration: 2s;">🎀</div>
+          <div class="absolute bottom-2 right-2 animate__animated animate__bounceIn animate__infinite" style="animation-duration: 2s; animation-delay: 0.5s;">🌸</div>
+
+          <h1 class="text-3xl text-pink-700 relative z-10">Happy Birthday</h1>
+          <h1 class="text-3xl text-pink-700 font-bold animate__animated animate__pulse animate__infinite relative z-10">Rara Cantik!</h1>
+          
+          <!-- Cute emoji line -->
+          <div class="my-3 text-2xl">
+            <span class="animate__animated animate__flash animate__infinite" style="animation-delay: 0s;">🎉</span>
+            <span class="animate__animated animate__flash animate__infinite" style="animation-delay: 0.5s;">🎊</span>
+            <span class="animate__animated animate__flash animate__infinite" style="animation-delay: 1s;">🎉</span>
+          </div>
+
+          <button class="mt-4 bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600 transition ease-in w-full animate__animated animate__delay-1s animate__tada relative z-10" onclick="ubahKartu()">
+            Pencet sini ya ayang!
+          </button>
+        `;
+        
+        document.getElementById('slide1').classList.add('animate__animated', 'animate__bounceIn');
+        currentSlide = 1;
+      }, 1000);
+    }
+
+    // Style untuk transisi yang smooth dan animasi kartun
+    const style = document.createElement('style');
+    style.textContent = `
+      .slide-container {
+        transition: all 0.5s ease-in-out;
+      }
+      .video-container {
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      
+      /* Floating hearts animation */
+      .floating-heart {
+        position: absolute;
+        top: 100vh;
+        font-size: 2rem;
+        animation: floatUp 8s infinite linear;
+        opacity: 0.8;
+      }
+      
+      @keyframes floatUp {
+        0% {
+          transform: translateY(100vh) rotate(0deg);
+          opacity: 0;
+        }
+        10% {
+          opacity: 1;
+        }
+        90% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-100px) rotate(360deg);
+          opacity: 0;
+        }
+      }
+      
+      /* Dancing characters */
+      .dancing-char {
+        font-size: 3rem;
+        filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+      }
+      
+      /* Psyduck-like character styles */
+      .psyduck-char {
+        position: relative;
+        width: 60px;
+        height: 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        filter: drop-shadow(3px 3px 6px rgba(0,0,0,0.3));
+      }
+      
+      .psyduck-body {
+        font-size: 3rem;
+        position: relative;
+        z-index: 1;
+      }
+      
+      .psyduck-face {
+        font-size: 1.5rem;
+        position: absolute;
+        top: 15px;
+        z-index: 2;
+      }
+      
+      /* Bigger walking Psyduck */
+      .walking-psyduck {
+        animation: walkAcross 15s infinite linear;
+      }
+      
+      .psyduck-walker {
+        position: relative;
+        width: 80px;
+        height: 100px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.4));
+        animation: walkBounce 0.8s infinite ease-in-out;
+      }
+      
+      .psyduck-body-big {
+        font-size: 4rem;
+        position: relative;
+        z-index: 1;
+      }
+      
+      .psyduck-face-big {
+        font-size: 2rem;
+        position: absolute;
+        top: 20px;
+        z-index: 2;
+      }
+      
+      .psyduck-arms {
+        font-size: 1.5rem;
+        position: absolute;
+        top: 35px;
+        z-index: 2;
+        animation: armWave 1s infinite ease-in-out;
+      }
+      
+      @keyframes walkAcross {
+        0% {
+          transform: translateX(-100px);
+        }
+        100% {
+          transform: translateX(100vw);
+        }
+      }
+      
+      @keyframes walkBounce {
+        0%, 100% {
+          transform: translateY(0px) scaleY(1);
+        }
+        50% {
+          transform: translateY(-8px) scaleY(0.95);
+        }
+      }
+      
+      @keyframes armWave {
+        0%, 100% {
+          transform: rotate(-10deg);
+        }
+        50% {
+          transform: rotate(10deg);
+        }
+      }
+      
+      /* Cute wobble effect for buttons */
+      .hover\\:scale-110:hover {
+        transform: scale(1.1);
+      }
+      
+      .hover\\:scale-105:hover {
+        transform: scale(1.05);
+      }
+      
+      /* Sparkle effect */
+      @keyframes sparkle {
+        0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+        50% { transform: scale(1.2) rotate(180deg); opacity: 0.7; }
+      }
+      
+      /* Rainbow text effect */
+      @keyframes rainbow {
+        0% { color: #ff6b6b; }
+        16% { color: #4ecdc4; }
+        32% { color: #45b7d1; }
+        48% { color: #96ceb4; }
+        64% { color: #ffeaa7; }
+        80% { color: #dda0dd; }
+        100% { color: #ff6b6b; }
+      }
+      
+      /* Cute bounce for emojis */
+      .emoji-bounce {
+        animation: bounceEmoji 2s infinite ease-in-out;
+      }
+      
+      @keyframes bounceEmoji {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>
